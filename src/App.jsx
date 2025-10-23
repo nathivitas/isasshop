@@ -1,0 +1,1 @@
+// Coloca aquí el código completo del canvas (Isa's Shop – SPA React (ES))
